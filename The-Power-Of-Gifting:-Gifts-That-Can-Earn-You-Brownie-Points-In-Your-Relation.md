@@ -9,10 +9,10 @@ There are few gifts which are feminine and are meant to be given to ladies femal
 
 When you gift flowers, you tend to speak something in a mysterious way that is rightly decoded by the recipient. [Send flowers to India](http://www.tajonline.com/gifts-to-india/flowers-fruits-1/) to someone you love and see the magic. 
 
-# 2. Personalized Gift Items:
+## 2. Personalized Gift Items:
 A mug with your loved one's picture of it or an image of you both is more valuable than any designer and costly mug. In a relationship, there always has to be some nostalgia moments that keeps you more connected to your dear one and when the same nostalgic moment for your both is printed or engraved on a thing which they use or see every day, it will strengthen your love every time and in return can be showered with some unexpected love. That's an amazing brownie point, right?
 
-# 3. Chocolates :
+### 3. Chocolates :
 They say chocolates are a substitute for intense love. So if you are far away from them and want to tell how much you love and miss them, send chocolates. That little sweet bar can intense your love life and add sweetness to your relation. 
 
 # 4. Wine:
